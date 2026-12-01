@@ -30,6 +30,11 @@ window.SITE={
   ],
   certs:[
     {i:'University of London',t:'Understanding Research Methods',u:'https://www.coursera.org/account/accomplishments/verify/KJI2VTA8BWPC'},
+    {
+      i: "University of California, Davis",
+      t: "Critical Thinking Skills for the Professional",
+      u: "https://www.coursera.org/account/accomplishments/verify/I620ZUZE9V8H",
+    },
     {i:'Meta',t:'Django Web Framework',u:'https://www.coursera.org/account/accomplishments/verify/RNWEM00J77S2'},
     {i:'University of Michigan',t:'Applied Machine Learning in Python',u:'https://www.coursera.org/account/accomplishments/verify/8ZN99CBJRNY8'},
     {i:'IBM',t:'AI Foundations: How Artificial Intelligence Works',u:'https://www.coursera.org/account/accomplishments/verify/JAEUGX2DZ4NR'},
